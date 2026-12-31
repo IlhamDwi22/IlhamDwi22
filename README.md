@@ -1,4 +1,4 @@
-<img src="img/ilham-github-header.jpg">
+<!-- <img src="img/ilham-github-header.jpg"> -->
 <div align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=16&duration=3000&pause=1000&color=20BFFF&center=true&vCenter=true&width=435&separator=%3C&lines=Welcome+to+my+digital+playground+%F0%9F%9A%80%3Cjangan+lupa+titik+koma;+%E2%98%95%3Cit's+not+a+bug%2C+it's+an+undocumented+feature+%F0%9F%98%89%3Cnpm+run+build+%26%26+pray+%F0%9F%A4%B2" alt="Typing SVG" /></a>
 </div>
@@ -115,6 +115,12 @@ I’m an Informatics Engineering student at **Politeknik Negeri Semarang (Poline
     <td>2D Game</td>
     <td><code>Unity</code> <code>C#</code></td>
     <td>Game petualangan 2D rhythm yang menggabungkan mekanisme platformer dengan pertarungan berbasis ketukan ritme musik.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/IlhamDwi22/shortlytics"><strong>Shortlytics</strong></a></td>
+    <td>Web App</td>
+    <td><code>Next.js</code> <code>PostgreSQL (Supabase)</code></td>
+    <td>URL shortener dengan analitik live berbasis Server-Sent Events, mencakup breakdown device, referrer, dan lokasi.</td>
   </tr>
 </table>
 

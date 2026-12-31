@@ -7,6 +7,9 @@
 <p align="center">
   Building practical web and mobile solutions with clean architecture, high curiosity, and a focus on solving everyday problems.
 </p>
+<p align="center">
+  <a href="https://ilhamds.my.id"><img src="https://img.shields.io/badge/Portfolio-ilhamds.my.id-010101?style=for-the-badge&logo=googlechrome&logoColor=20BFFF" alt="Portfolio - ilhamds.my.id" /></a>
+</p>
 
 ---
 
@@ -17,6 +20,7 @@ I’m an Informatics Engineering student at **Politeknik Negeri Semarang (Poline
 - 🎓 **Education:** Informatics Engineering at Politeknik Negeri Semarang (Polines)
 - 💡 **Focus Areas:** Full-Stack Web Development, Mobile App Development, and Game Logic
 - 🌱 **Currently Exploring:** Modern JavaScript ecosystem, Advanced Flutter/Dart architecture, and Backend APIs
+- 🌐 **Portfolio:** [ilhamds.my.id](https://ilhamds.my.id)
 
 ---
 
@@ -153,6 +157,7 @@ I’m an Informatics Engineering student at **Politeknik Negeri Semarang (Poline
 ## 🔗 Connect With Me
 
 <p align="center">
+  <a href="https://ilhamds.my.id"><img src="https://img.shields.io/badge/Portfolio-010101?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://instagram.com/ilhamdwiisp"><img src="https://img.shields.io/badge/Instagram-010101?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://linkedin.com/in/ilham-dwipangga-sunarko-putra-b15223336"><img src="https://img.shields.io/badge/LinkedIn-010101?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="http://discordapp.com/users/765834825994076182"><img src="https://img.shields.io/badge/Discord-010101?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
